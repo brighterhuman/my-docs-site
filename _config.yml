@@ -1,0 +1,6 @@
+title: My Publishing Hub
+description: Thoughts, articles, and guides straight from Google Docs.
+theme: jekyll-theme-cayman
+
+# This tells Jekyll to look for your Markdown files in a clean structure
+permalink: /:title/
